@@ -1,0 +1,32 @@
+BELLA BOUTIQUE — VERSÃO 2 (CATÁLOGO + SACOLA + WHATSAPP)
+
+Conteúdo:
+- index.html: site responsivo com catálogo, filtros por categoria, detalhes do produto, seleção de tamanho/cor, sacola, alteração de quantidade e resumo do pedido no WhatsApp.
+
+IMPORTANTE:
+- É um protótipo. Nome, produtos, preços, endereço, Instagram, imagens e WhatsApp são demonstrativos/fictícios.
+- O número do WhatsApp está como 5521999999999. Troque pela linha comercial autorizada da loja, em formato país + DDD + número, apenas dígitos.
+- O carrinho funciona no navegador, mas não salva pedidos nem estoque em servidor.
+- Não há pagamento online; o pedido é enviado ao WhatsApp para confirmação manual.
+- As imagens são carregadas de URLs externas do Unsplash e precisam de internet.
+
+PUBLICAÇÃO GRATUITA (GitHub + Cloudflare Pages):
+1. Abra o repositório GitHub criado para a Bella Boutique.
+2. Entre no repositório e abra o arquivo index.html antigo.
+3. Para substituir: abra o arquivo, use o lápis (Edit), selecione todo o código antigo e substitua pelo conteúdo do novo index.html; ou use Add file > Upload files e envie o novo index.html, confirmando a substituição.
+4. Faça Commit changes.
+5. Se o Cloudflare Pages já estiver conectado ao repositório, ele publica automaticamente após o commit.
+6. Abra o endereço .pages.dev e teste no celular.
+
+Se ainda não publicou:
+1. Crie repositório público no GitHub.
+2. Envie index.html para o repositório.
+3. No Cloudflare: Workers & Pages > Create > Pages > Connect to Git.
+4. Escolha o repositório; Framework preset: None; Build command vazio; Build output directory: /.
+5. Salve e publique.
+
+TESTES OBRIGATÓRIOS ANTES DE MOSTRAR A UMA LOJA:
+- Abra um produto, selecione tamanho e cor, adicione à sacola.
+- Aumente/diminua quantidade e remova item.
+- Clique em finalizar e confira se o WhatsApp abre com o resumo correto.
+- Substitua o número fictício pelo número autorizado antes de uma demonstração real.
